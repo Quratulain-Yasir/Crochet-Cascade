@@ -19,7 +19,7 @@ const Products = ( ) => {
               <img onClick={() => {
                 navigate(`/product/${item._id}`);
                 scrollTo(0, 0);
-              }} className="bg-cyan-100 sm:h-60 sm:w-full" src={item.image} alt="teacher_pro" />
+              }} className="bg-cyan-100 sm:h-60 sm:w-full" src={item.image} alt="product" />
               <div className="p-4 product-detail-cover-bg">
                 <div className="flex items-center justify-between text-center text-green-500">
                   <div className="inline-flex items-center gap-3">

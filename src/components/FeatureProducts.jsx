@@ -19,14 +19,14 @@ const FeatureProducts = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-5 max-w-4xl mx-auto">
         {/* Box 1 */}
-        <div className="aspect-square p-6 flex flex-col items-center justify-center gap-2 "> 
+        <div className="aspect-square p-6 flex flex-col items-center justify-center gap-2"> 
 
 <figure class="group relative overflow-hidden rounded-xl cursor-pointer shadow-lg hover:shadow-green-900" tabindex="0">
   {/* <!-- Primary image (SEO-friendly alt text) --> */}
   <img 
     src={featurep1} 
     alt="Handmade pastel pink crochet blanket folded on a chair" 
-    loading="lazy" decoding="async"
+     
     class="w-70 h-auto transition-opacity duration-300 ease-in-out group-hover:opacity-0 group-focus:opacity-0"
   />
 
@@ -35,8 +35,7 @@ const FeatureProducts = () => {
     src={featurep1s} 
     alt=""
     aria-hidden="true"
-    width="1200" height="800"
-    loading="lazy" decoding="async"
+    width="1200" height="800" 
     class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 ease-in-out group-hover:opacity-100 group-focus:opacity-100"
   />
 
@@ -60,7 +59,7 @@ const FeatureProducts = () => {
   <img 
     src={featurep2} 
     alt="Handmade pastel pink crochet blanket folded on a chair" 
-    loading="lazy" decoding="async"
+     
     class="w-70 h-auto transition-opacity duration-300 ease-in-out group-hover:opacity-0 group-focus:opacity-0"
   />
 
