@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import "tailwindcss";
+
+h1,
+h2,
+nav {
+  font-family: Playfair Display;
+}
+p,
+button,
+h3,
+a {
+  font-family: Inter;
+}
+:root {
+  --bg-primary: radial-gradient(circle at top right, #F7C8D0, #f8d0ac, #FDFBF7, #FDFBF7);
+ --bg-secondary: radial-gradient(circle at bottom left, #2F4F4F, #C2A97F, #E5E5E5, #FDFBF7); /* forest green → golden beige → light gray → off-white */
+
+
+
+  --linear-gradient-one: linear-gradient(135deg, #7b2cbf, #ffcc00);
+  --linear-gradient-two: linear-gradient(135deg, #ff5757, #8c52ff);
+    --linear-gradient-three:  linear-gradient(
+    to bottom,
+    #e18192,    
+    #f4b183,    
+    #fef5a5,   
+    #fbcff2 ,
+    #fbcff2     
+  )
+
+  /* 🎨 Solid Colors */
+   --color-primarys: #2F4F4F;
+  --color-primary: #2F4F4F;   /* deep forest green */
+  --color-secondary: #F7C8D0; /* blush pink */
+  --color-accent: #FFDAB9;    /* warm peach */
+  --color-highlight: #a8916a; /* golden beige */
+  --color-neutral: #E5E5E5;   /* light gray */
+  --color-bg: #FDFBF7;        /* off-white */
+
+  /* 🎨 Text */
+  --text-primary: #2F4F4F; /* dark green for headings */
+  --text-secondary: #333333; /* dark gray for body */
+
+  
+}
+@layer utilities {
+  .bg-primary {
+    background-image: var(--bg-primary);
+  }
+    .bg-secondary {
+    background-image: var(--bg-secondary);
+  }
+  .heading{
+    color: var(--text-primary);
+  }
+  .cta-btn{
+    background-color: var(--color-primary);
+    color: var(--color-accent);
+    box-shadow: 2px 4px 6px var(--color-primary);
+  } 
+  .product-detail-cover-bg{
+    background-color: var(--color-secondary);
+  }
+}
+
+.bounce {
+  animation: upDown 1s infinite ease-in-out;
+}
+
+@keyframes upDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+ 
