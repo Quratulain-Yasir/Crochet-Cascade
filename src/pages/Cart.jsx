@@ -9,23 +9,22 @@ import Navbar from '../components/Navbar';
 const cartItems = [
   {
     id: 1,
-    name: 'Glow BB Cream',
-    shade: 'Natural',
+    name: 'Red Cardigan', 
     image: featurep1,
-    originalPrice: 2100,
-    discountedPrice: 1850,
+    originalPrice: 8000,
+    discountedPrice: 6000,
     quantity: 1,
   },
   {
     id: 2,
-    name: 'Facial Kit Bundle Deal',
+    name: 'Garden Cardigan',
     image: featurep2,
     originalPrice: 4050,
     discountedPrice: 3600,
     quantity: 1,
   },  {
     id: 3,
-    name: 'LipBam',
+    name: 'Brown Bear Cardigan',
     image: featurep3 ,
     originalPrice: 2050,
     discountedPrice: 1600,
@@ -39,7 +38,7 @@ export default function Cart() {
 <Navbar />
     <div className="min-h-screen px-4 py-8">
       {/* Header */}
-      <div className="bg-gradient-to-r from-[#fff0e1] to-[#ffac54] py-4 text-white text-2xl font-semibold text-center py-4">
+      <div className="bg-secondary py-4 text-white text-2xl font-semibold text-center py-4">
         SHOPPING CART
       </div>
 {/* table container */}

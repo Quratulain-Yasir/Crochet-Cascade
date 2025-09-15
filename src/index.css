@@ -14,7 +14,7 @@ a {
 }
 :root {
   --bg-primary: radial-gradient(circle at top right, #F7C8D0, #f8d0ac, #FDFBF7, #FDFBF7);
- --bg-secondary: radial-gradient(circle at bottom left, #2F4F4F, #C2A97F, #E5E5E5, #FDFBF7); /* forest green → golden beige → light gray → off-white */
+--bg-secondary: linear-gradient(to right, #2F4F4F, #C2A97F, #d3bc95, rgb(231, 217, 190)); /* forest green → golden beige → light gray → off-white */
 
 
 

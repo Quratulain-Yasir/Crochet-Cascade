@@ -8,7 +8,7 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="bg-[#1A1A1A] text-white">
+    <footer className="bg-[#2F4F4F] text-white">
       <div className="max-w-7xl mx-auto sm:px-18 px-10 py-12">
         <div className="flex flex-col md:flex-row justify-between items-start gap-12 md:gap-0">
           {/* Left - Logo */}
